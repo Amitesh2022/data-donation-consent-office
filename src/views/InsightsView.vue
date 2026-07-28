@@ -1,0 +1,1 @@
+<template><section class="panel insight"><span class="eyebrow">Why it matters</span><h2>Let people stay in control of donated data</h2><p>Participants can understand a study, give informed consent and withdraw it when they choose.</p></section></template>
